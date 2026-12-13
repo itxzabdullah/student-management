@@ -1,0 +1,33 @@
+---
+- name: Configure Student Management Application Environment
+  hosts: local
+  become: false
+
+  vars:
+    app_dir: "/tmp/student-mgmt-env"
+    app_port: 8000
+    app_env: "production"
+
+  tasks:
+    - name: Task 1 - Ensure application directory exists
+      ansible.builtin.file:
+        path: "{{ app_dir }}"
+        state: directory
+        mode: "0755"
+
+    - name: Task 2 - Configure application environment variables
+      ansible.builtin.copy:
+        dest: "{{ app_dir }}/.env"
+        content: |
+          APP_ENV={{ app_env }}
+          APP_PORT={{ app_port }}
+          DB_PATH={{ app_dir }}/students.db  
+        mode: "0644"
+
+    - name: Task 3 - Deploy environment verification script
+      ansible.builtin.copy:
+        dest: "{{ app_dir }}/check_env.sh"
+        content: |
+          #!/bin/bash
+          echo "Environment configured on Port {{ app_port }}"
+        mode: "0755"

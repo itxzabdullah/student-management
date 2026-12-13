@@ -1,6 +1,6 @@
 services:
   student-app:
-    build:
+    build: .
     container_name: student-mgmt-app
     ports:
       - "8000:8000"

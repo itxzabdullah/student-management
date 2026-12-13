@@ -99,3 +99,7 @@ ansible-playbook -i inventory.ini playbook.yml
 docker compose up -d --build
 
 ```
+## Branching & Workflow
+- `main`: stable release branch
+- `development`: integration branch
+- `feature/*`: feature/IaC/config changes

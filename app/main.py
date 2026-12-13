@@ -23,7 +23,7 @@ def home():
     <!DOCTYPE html>
     <html>
     <head>
-        <title>Student Management System v1.0</title>
+        <title>Student Management System v2.0 (Updated)</title>
         <style>
             body { font-family: system-ui, sans-serif; max-width: 750px; margin: 40px auto; padding: 0 20px;}
             input, button { padding: 8px; margin: 4px 0;}
@@ -33,7 +33,7 @@ def home():
     </head>
 
     <body>
-        <h2>Student Management System (v1.0)</h2>
+        <h2>Student Management System (v2.0)</h2>
         <div>
             <input id="name" placeholder="Full Name" />
             <input id="roll" placeholder="Roll No (e.g. 12345)" />

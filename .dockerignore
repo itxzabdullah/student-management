@@ -1,0 +1,16 @@
+.git
+.github
+.gitignore
+.dockerignore
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite*
+.pytest_cache/
+.venv/
+venv/
+terraform/
+ansible/
+tests/
+README.md
+.env*
